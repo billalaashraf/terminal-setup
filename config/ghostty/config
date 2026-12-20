@@ -1,0 +1,8 @@
+# Installed by terminal-setup (install.sh)
+
+# Built-in Ghostty theme. The Monokai Pro variants in ./themes are also
+# available, e.g.  theme = Monokai Pro
+theme = Material Design Colors
+
+# No font-family is set on purpose: Ghostty's default font has Nerd Font
+# icons built in, which Powerlevel10k needs.
